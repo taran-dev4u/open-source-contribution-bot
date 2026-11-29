@@ -60,13 +60,6 @@ class BotConfig:
                 default_branch="main",
             ),
             MonitoredPR(
-                upstream_repo="aeon-toolkit/aeon",
-                fork_repo="taran-dev4u/aeon",
-                pr_number=4000,
-                head_branch="fix/stl-extrapolation-lowpass-3994",
-                default_branch="main",
-            ),
-            MonitoredPR(
                 upstream_repo="SeitaBV/timely-beliefs",
                 fork_repo="taran-dev4u/timely-beliefs",
                 pr_number=266,

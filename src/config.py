@@ -53,20 +53,6 @@ class BotConfig:
                 default_branch="main",
             ),
             MonitoredPR(
-                upstream_repo="docling-project/docling",
-                fork_repo="taran-dev4u/docling",
-                pr_number=4951,
-                head_branch="fix/docx-nested-list-empty-paragraphs",
-                default_branch="main",
-            ),
-            MonitoredPR(
-                upstream_repo="SeitaBV/timely-beliefs",
-                fork_repo="taran-dev4u/timely-beliefs",
-                pr_number=266,
-                head_branch="fix/copy-interval-overflow-pg12",
-                default_branch="main",
-            ),
-            MonitoredPR(
                 upstream_repo="NVIDIA-NeMo/Automodel",
                 fork_repo="taran-dev4u/Automodel",
                 pr_number=4908,

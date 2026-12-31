@@ -59,6 +59,13 @@ class BotConfig:
                 head_branch="refactor/distributed-thd-and-tp-replicas-types",
                 default_branch="main",
             ),
+            MonitoredPR(
+                upstream_repo="FlexMeasures/flexmeasures-client",
+                fork_repo="taran-dev4u/flexmeasures-client",
+                pr_number=326,
+                head_branch="feat/add-get-asset-jobs",
+                default_branch="main",
+            ),
         ]
     )
 
@@ -70,6 +77,7 @@ class BotConfig:
             "docling-project/docling",
             "aeon-toolkit/aeon",
             "FlexMeasures/flexmeasures",
+            "FlexMeasures/flexmeasures-client",
             "SeitaBV/timely-beliefs",
         ]
     )
@@ -78,6 +86,7 @@ class BotConfig:
         default_factory=lambda: [
             MonitoredFork("taran-dev4u/aquascope", "Rekin226/aquascope", "main"),
             MonitoredFork("taran-dev4u/flexmeasures", "FlexMeasures/flexmeasures", "main"),
+            MonitoredFork("taran-dev4u/flexmeasures-client", "FlexMeasures/flexmeasures-client", "main"),
             MonitoredFork("taran-dev4u/optuna", "optuna/optuna", "master"),
             MonitoredFork("taran-dev4u/aeon", "aeon-toolkit/aeon", "main"),
             MonitoredFork("taran-dev4u/timely-beliefs", "SeitaBV/timely-beliefs", "main"),
